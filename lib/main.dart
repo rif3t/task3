@@ -47,7 +47,7 @@ class Developer extends Employee implements Skills {
 }
 
 void main() {
-  Developer dev = Developer("Ahmed", 25, 8000);
+  Developer dev = Developer("Ahmed", 22, 15000);
 
   print("University: ${Person.universityName}");
   dev.showInfo();
